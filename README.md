@@ -48,23 +48,31 @@ AWS information is spread across long PDFs, technical reference pages, customer 
 ## Architecture
 
 ```mermaid
-flowchart LR
-    A[PDF · AWS webpages · YouTube] --> B[Load pages, web text and transcript]
-    B --> C[Clean, deduplicate and add source metadata]
-    C --> D[Recursive token-aware chunks]
-    D --> E[Normalized MiniLM embeddings on CPU]
-    E --> F[(Persistent ChromaDB)]
+flowchart TD
+    subgraph ingest["Build the knowledge base"]
+        sources["AWS whitepaper · S3 guide<br/>Netflix case study · YouTube captions"]
+        sources --> clean["Load and clean text<br/>Keep source URLs and PDF page numbers"]
+        clean --> split["Split into 200-token chunks<br/>with 30-token overlap"]
+        split --> embed["Encode chunks with MiniLM on CPU"]
+        embed --> index[("ChromaDB<br/>Text, metadata and 384-dimensional vectors")]
+    end
 
-    Q[Question] --> V[MiniLM query embedding]
-    V --> R[Nearest candidates with optional category filter]
-    F --> R
-    R --> M[Cosine threshold and similarity or MMR selection]
-    M -->|empty| X[Evidence fallback]
-    M -->|selected chunks| P[Numbered context and LCEL prompt]
-    P --> G[Groq GPT-OSS 120B]
-    G --> K[Validate and map citations]
-    K --> O[Answer with source cards]
-    K -->|invalid or incomplete| X
+    subgraph search["Retrieve evidence for each question"]
+        question["Question in Streamlit"] --> query["Encode question with MiniLM"]
+        query --> nearest["Find nearest chunks<br/>Apply optional category filter"]
+        nearest --> select["Apply cosine threshold<br/>Select by similarity or MMR"]
+    end
+    index --> nearest
+
+    subgraph answer["Generate and check the answer"]
+        prompt["LCEL prompt with the question<br/>and numbered excerpts"]
+        prompt --> model["Groq · GPT-OSS 120B"]
+        model --> check{"Complete answer with valid<br/>excerpt references?"}
+        check -->|Yes| cited["Show answer and source cards<br/>with excerpts, URLs and PDF pages"]
+        check -->|No| fallback["Show insufficient-evidence response"]
+    end
+    select -->|Passages selected| prompt
+    select -->|No passages| fallback
 ```
 
 | Layer | Implementation |
