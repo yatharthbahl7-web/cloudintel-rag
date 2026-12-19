@@ -32,7 +32,7 @@ Open **http://127.0.0.1:8501**. On macOS or Linux use `.venv/bin/python` for the
 
 ## Streamlit Community Cloud
 
-Use `yatharthbahl7-web/cloudintel-rag`, branch `main`, entry point `app.py` and Python 3.12. A fresh instance builds its index from the public sources. If YouTube declines the caption request, the sidebar shows the available sources and the app continues with the PDF and webpages.
+Use `yatharthbahl7-web/cloudintel-rag`, branch `main` and entry point `app.py`. The hosted deployment uses Python 3.14. The requirements select compatible NumPy, pandas and Linux CPU PyTorch builds for that environment and for the local Python 3.12 setup. A fresh instance builds its index from the public sources. If YouTube declines the caption request, the sidebar shows the available sources and the app continues with the PDF and webpages.
 
 Visitors can enter a Groq key for their own session. To provide generation through an operator-managed account, set `GROQ_API_KEY` in the app's Streamlit Secrets settings. [Community Cloud deployment guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
 

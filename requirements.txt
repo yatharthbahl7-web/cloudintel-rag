@@ -1,5 +1,6 @@
-# Python 3.12. CPU embeddings, persistent local Chroma and Groq generation.
+# Local notebook on Python 3.12 and Streamlit Community Cloud on Python 3.14.
 torch @ https://download.pytorch.org/whl/cpu/torch-2.14.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.12"
+torch @ https://download.pytorch.org/whl/cpu/torch-2.14.0%2Bcpu-cp314-cp314-manylinux_2_28_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.14"
 streamlit==1.56.0
 chromadb==1.5.9
 langchain-core==1.9.5
@@ -9,8 +10,10 @@ langchain-community==0.4.2
 langchain-text-splitters==1.2.0
 sentence-transformers==6.1.0
 transformers==5.17.0
-numpy==1.26.4
-pandas==2.2.2
+numpy==1.26.4 ; python_version < "3.13"
+numpy==2.3.5 ; python_version >= "3.13"
+pandas==2.2.2 ; python_version < "3.13"
+pandas==2.3.3 ; python_version >= "3.13"
 pypdf==7.4.1
 youtube-transcript-api==1.2.6
 beautifulsoup4==4.15.0
