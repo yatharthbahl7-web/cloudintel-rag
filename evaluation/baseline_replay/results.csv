@@ -1,0 +1,21 @@
+question,in_domain,retrieved_categories,hit_at_5,answered,has_citations,latency_seconds,status,answer
+What is Amazon S3?,True,"['documentation', 'whitepaper']",True,False,False,0.715,invalid_citations,I could not find sufficient information in the knowledge base.
+What are the different Amazon S3 storage classes?,True,"['documentation', 'tutorial', 'whitepaper']",True,False,False,0.779,invalid_citations,I could not find sufficient information in the knowledge base.
+What is Amazon EC2?,True,['whitepaper'],True,False,False,0.445,invalid_citations,I could not find sufficient information in the knowledge base.
+What is AWS Lambda used for?,True,['whitepaper'],True,False,False,0.671,invalid_citations,I could not find sufficient information in the knowledge base.
+How does Netflix use AWS infrastructure?,True,"['case_study', 'whitepaper']",True,False,False,0.764,invalid_citations,I could not find sufficient information in the knowledge base.
+What are the benefits of cloud computing?,True,['whitepaper'],True,True,True,0.678,answered,"Cloud computing delivers several key advantages:
+
+* **On‑demand access to a full range of services** – you can provision servers, storage, databases and many application services over the Internet without having to own or maintain the underlying hardware [2].
+
+* **Scalable capacity** – you can acquire as much or as little capacity as needed and scale up or down within minutes, eliminating costly idle resources and limited‑capacity constraints [3].
+
+* **Increased speed and agility** – new IT resources are available with a click, reducing provisioning time from weeks to minutes and enabling faster experimentation and development [3].
+
+* **Cost savings** – you stop spending money on building, running, and maintaining your own data‑center infrastructure, allowing you to focus on business‑differentiating projects [3].
+
+* **Global reach** – applications can be deployed in multiple AWS regions worldwide in minutes, giving you a global presence quickly [3].
+
+These benefits together make cloud computing a flexible, cost‑effective, and rapid platform for building and running applications."
+Who won the FIFA World Cup in 2022?,False,[],,False,False,0.033,no_evidence,I could not find sufficient information in the knowledge base.
+What is the recipe for chocolate cake?,False,[],,False,False,0.03,no_evidence,I could not find sufficient information in the knowledge base.

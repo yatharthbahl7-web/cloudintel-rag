@@ -1,0 +1,8 @@
+{
+  "source_hit_at_5": 1.0,
+  "answer_rate": 1.0,
+  "citation_coverage": 1.0,
+  "out_of_domain_rejection": 1.0,
+  "mean_latency_seconds": 0.5325,
+  "api_errors": 0
+}

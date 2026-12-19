@@ -1,0 +1,21 @@
+question,in_domain,retrieved_categories,hit_at_5,answered,has_citations,latency_seconds,answer
+What is Amazon S3?,True,"['documentation', 'whitepaper']",True,False,False,0.55,I could not find sufficient information in the knowledge base.
+What are the different Amazon S3 storage classes?,True,"['documentation', 'tutorial', 'whitepaper']",True,False,False,0.84,I could not find sufficient information in the knowledge base.
+What is Amazon EC2?,True,['whitepaper'],True,False,False,0.65,I could not find sufficient information in the knowledge base.
+What is AWS Lambda used for?,True,['whitepaper'],True,False,False,0.56,I could not find sufficient information in the knowledge base.
+How does Netflix use AWS infrastructure?,True,"['case_study', 'whitepaper']",True,True,True,0.73,"Netflix runs its entire streaming and analytics operations on Amazon Web Services. By using AWS, Netflix can spin up thousands of servers and terabytes of storage in minutes, giving it the scale to deliver its video library to users worldwide on web browsers, tablets and mobile devices [1]. The platform also leverages AWS to power the analytics workloads that optimize the performance of its global service, enabling the delivery of billions of hours of content each month [3]."
+What are the benefits of cloud computing?,True,['whitepaper'],True,True,True,0.92,"Cloud computing delivers several key advantages:
+
+* **On‑demand access to a full range of services** – you can provision servers, storage, databases and other application services over the Internet without having to own or maintain the underlying hardware [2].
+
+* **Elimination of idle, costly resources** – you only use the capacity you need and can scale up or down within minutes, avoiding the expense of over‑provisioned or under‑utilized infrastructure [3].
+
+* **Increased speed and agility** – new IT resources are available with a click, reducing the time to provision from weeks to minutes and enabling faster experimentation and development [3].
+
+* **Reduced operational spend** – you no longer need to run and maintain your own data centers, allowing you to focus on business‑differentiating projects rather than on hardware rack‑and‑stack tasks [3].
+
+* **Rapid global reach** – applications can be deployed in multiple AWS regions worldwide in just minutes, giving you a global presence quickly [3].
+
+These benefits together make cloud computing a flexible, cost‑effective, and fast way to build and run applications. [2][3]"
+Who won the FIFA World Cup in 2022?,False,[],,False,False,0.02,I could not find sufficient information in the knowledge base.
+What is the recipe for chocolate cake?,False,[],,False,False,0.02,I could not find sufficient information in the knowledge base.

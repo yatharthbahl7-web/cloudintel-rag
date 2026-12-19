@@ -1,0 +1,6 @@
+Metric,Result
+Source Hit@5,100.00%
+In-Domain Answer Rate,33.33%
+In-Domain Citation Coverage,33.33%
+Out-of-Domain Rejection Accuracy,100.00%
+Average Response Latency,0.54 seconds

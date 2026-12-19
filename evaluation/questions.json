@@ -1,0 +1,49 @@
+[
+  {
+    "question": "What is Amazon S3?",
+    "expected": [
+      "documentation",
+      "whitepaper",
+      "tutorial"
+    ]
+  },
+  {
+    "question": "What are the different Amazon S3 storage classes?",
+    "expected": [
+      "documentation",
+      "whitepaper"
+    ]
+  },
+  {
+    "question": "What is Amazon EC2?",
+    "expected": [
+      "whitepaper"
+    ]
+  },
+  {
+    "question": "What is AWS Lambda used for?",
+    "expected": [
+      "whitepaper"
+    ]
+  },
+  {
+    "question": "How does Netflix use AWS infrastructure?",
+    "expected": [
+      "case_study"
+    ]
+  },
+  {
+    "question": "What are the benefits of cloud computing?",
+    "expected": [
+      "whitepaper"
+    ]
+  },
+  {
+    "question": "Who won the FIFA World Cup in 2022?",
+    "expected": []
+  },
+  {
+    "question": "What is the recipe for chocolate cake?",
+    "expected": []
+  }
+]

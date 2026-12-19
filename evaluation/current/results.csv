@@ -1,0 +1,22 @@
+question,in_domain,retrieved_categories,hit_at_5,answered,has_citations,latency_seconds,status,answer
+What is Amazon S3?,True,"['documentation', 'whitepaper']",True,True,True,0.954,answered,"Amazon S3 (Amazon Simple Storage Service) is an object‑storage service that provides industry‑leading scalability, data availability, security, and performance. It lets customers of any size store and protect any amount of data for a wide range of use cases—such as websites, mobile apps, backup and restore, archive, enterprise applications, IoT devices, and big‑data analytics—and includes easy‑to‑use management features for organizing data and configuring fine‑tuned access controls[1][4]."
+What are the different Amazon S3 storage classes?,True,"['documentation', 'tutorial', 'whitepaper']",True,True,True,0.657,answered,"Amazon S3 provides several storage classes that are optimized for different access patterns, durability, and cost needs [1]:
+
+- **S3 Intelligent‑Tiering** – automatically moves data between tiers for unknown or changing access patterns.  
+- **S3 Standard** – for frequently accessed data.  
+- **S3 Express One Zone** – for the most frequently accessed data stored in a single Availability Zone.  
+- **S3 Standard‑Infrequent Access (S3 Standard‑IA)** – for less‑frequently accessed data with rapid access when needed.  
+- **S3 One Zone‑Infrequent Access (S3 One Zone‑IA)** – similar to Standard‑IA but stored in a single Availability Zone.  
+- **S3 Glacier Instant Retrieval** – archive storage that provides immediate access to data."
+What is Amazon EC2?,True,['whitepaper'],True,True,True,0.76,answered,"Amazon EC2 (Amazon Elastic Compute Cloud) is a web service that delivers secure, resizable compute capacity in the cloud. It lets you quickly obtain, configure, and run server instances with full control of the resources, enabling rapid scaling up or down and pay‑only‑for‑use economics while supporting resilient, web‑scale applications[4]."
+What is AWS Lambda used for?,True,['whitepaper'],True,True,True,0.423,answered,"AWS Lambda is a server‑less compute service that lets you run code without provisioning or managing servers. It can execute code for virtually any type of application or backend service, and can be triggered automatically by other AWS services or called directly from web or mobile apps, with billing based only on the compute time used[1]."
+How does Netflix use AWS infrastructure?,True,"['case_study', 'whitepaper']",True,True,True,0.585,answered,"Netflix runs its global streaming service on Amazon Web Services. Using AWS, Netflix can launch thousands of servers and provision terabytes of storage in minutes, enabling users to stream shows and movies worldwide on web browsers, tablets and mobile devices such as iPhones [1]. The platform also leverages AWS to deliver billions of hours of video each month and to operate its analytics platform that optimizes performance of the service [3]."
+What are the benefits of cloud computing?,True,['whitepaper'],True,True,True,0.823,answered,"Cloud computing provides several key benefits:
+
+- **Simple, on‑demand access to infrastructure and services** – you can provision servers, storage, databases and a broad set of application services via a web interface while AWS owns and maintains the underlying hardware[2].  
+- **Rapid scalability** – you can request as much or as little capacity as needed and scale up or down within minutes[3].  
+- **Increased speed and agility** – new IT resources are a click away, reducing provisioning time from weeks to minutes and accelerating development and experimentation[3].  
+- **Cost savings** – you stop spending money on building, running, and maintaining your own data centers, allowing you to focus on business‑specific projects[3].  
+- **Global reach** – applications can be deployed in multiple AWS regions around the world within minutes, enabling a worldwide presence quickly[3]."
+Who won the FIFA World Cup in 2022?,False,[],,False,False,0.033,no_evidence,I could not find sufficient information in the knowledge base.
+What is the recipe for chocolate cake?,False,[],,False,False,0.025,no_evidence,I could not find sufficient information in the knowledge base.
