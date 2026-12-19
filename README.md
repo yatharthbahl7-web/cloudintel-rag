@@ -4,6 +4,8 @@
 
 CloudIntel answers questions about AWS using a local index of a whitepaper, a user guide, a customer case study and a video transcript. Each accepted answer links to the retrieved passages that the model cited. Open a source card to inspect the excerpt, its cosine score and the original URL or PDF page.
 
+[Open CloudIntel on Streamlit](https://yatharthbahl7-web-cloudintel-rag-app-mfmzry.streamlit.app)
+
 ![CloudIntel welcome screen with suggested questions and live index counts](assets/screenshots/welcome.png)
 
 <details><summary>See a live Lambda answer with the PDF citation expanded</summary>
